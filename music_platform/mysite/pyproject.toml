@@ -1,0 +1,13 @@
+[project]
+name = "music-platform"
+version = "1.0.0"
+authors = [
+    { name = "Zachary" }
+]
+description = "A professional Django-based music and album management system"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "django>=5.1",
+    "Pillow",
+]
